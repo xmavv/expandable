@@ -1,6 +1,14 @@
 {
-  "name": "expandable",
+  "name": "mav-expandable",
   "version": "1.0.0",
+  "description": "Expandable component for React",
+  "keywords": ["react", "expand", "expandable", "lightweight", "component", "ui"],
+  "homepage": "https://github.com/xmavv/expandable",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xmavv/expandable.git"
+  },
+  "license": "Apache-2.0",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
