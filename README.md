@@ -111,7 +111,7 @@ root provider that holds expand/collapse state
 
 renders always-visible `children`, and `expand` component when expanded
 
-| prop       ** | type           | default | description                                 |
+| prop          | type           | default | description                                 |
 |---------------|----------------|---------|---------------------------------------------|
 | `children`    | `ReactNode`    | —       | content shown whether expanded or collapsed |
 | `expand`      | `ReactElement` | —       | content rendered only when expanded         |
@@ -125,7 +125,7 @@ built-in toggle button with Lucide chevron icons (`ChevronRight` / `ChevronDown`
 
 returns:
 
-| property     | type                                | description                              |
+| prop         | type                                | description                              |
 |--------------|-------------------------------------|------------------------------------------|
 | `isExpanded` | `boolean`                           | current expanded state                   |
 | `onExpand`   | `Dispatch<SetStateAction<boolean>>` | setter to expand or collapse the section |
