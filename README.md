@@ -1,4 +1,4 @@
-# mav-expandable
+# [mav-expandable](https://www.npmjs.com/package/mav-expandable)
 
 a lightweight, composable expandable/collapsible component for react
 
