@@ -9,6 +9,7 @@ import {
   useState,
 } from "react";
 import {ChevronDown, ChevronRight} from "lucide-react";
+import "./styles/styles.css"
 
 const ExpandableContext = createContext<{
   isExpanded: boolean;
